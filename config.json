@@ -1,0 +1,107 @@
+{
+  "quicklaunch": [
+    {
+      "name": "IAM",
+      "dossier": "D:\\Sidali\\Neoverse\\SGSIA\\Environement\\SolutionDotnet\\IAM",
+      "cmd": "dotnet.exe .\\Intalio.IAM.dll --urls \"http://localhost:9190\""
+    },
+    {
+      "name": "Designer",
+      "dossier": "D:\\Sidali\\Neoverse\\SGSIA\\Environement\\SolutionDotnet\\CaseDesigner",
+      "cmd": "dotnet.exe .\\Intalio.Case.Designer.dll --urls \"http://localhost:9193\""
+    },
+    {
+      "name": "Tomcat (cmd)",
+      "dossier": "D:\\Sidali\\Neoverse\\SGSIA\\Environement\\SolutionJava\\Tomcat\\bin",
+      "cmd": "startup.bat"
+    },
+    {
+      "name": "Portal",
+      "dossier": "D:\\Sidali\\Neoverse\\SGSIA\\Environement\\SolutionDotnet\\CasePortal",
+      "cmd": "dotnet.exe .\\Intalio.Case.Portal.dll --urls \"http://localhost:9194\""
+    },
+    {
+      "name": "DMS",
+      "dossier": "D:/Sidali/Neoverse/SGSIA/Environement/SolutionDotnet/DMS",
+      "cmd": "dotnet.exe .\\Intalio.DMS.Standalone.dll --urls \"http://localhost:9191\""
+    },
+    {
+      "name": "Tomcat Archive (cmd)",
+      "dossier": "D:\\Sidali\\Neoverse\\SGSIA\\Environement\\SolutionJava\\Tomcat-9.0_archive\\bin",
+      "cmd": "startup.bat"
+    },
+    {
+      "name": "SGSIA_CASE_API",
+      "dossier": "D:\\Sidali\\Dev\\Phase2devTest",
+      "cmd": "python run.py"
+    },
+    {
+      "name": "Task_Front-end",
+      "dossier": "D:\\Sidali\\Tasks2\\Dev\\Phase 2\\Phase 02\\Code\\DEV\\frontend",
+      "cmd": "npm run dev"
+    },
+    {
+      "name": "Task_Back-end",
+      "dossier": "D:\\Sidali\\Tasks2\\Dev\\Phase 2\\Phase 02\\Code\\DEV\\backend",
+      "cmd": "npm run dev"
+    }
+  ],
+  "dms_switcher": {
+    "auth": {
+      "token_url": "http://localhost:9190/connect/token",
+      "client_id": "a1b563e8-7c25-4d03-ac19-a4a7250dc359",
+      "client_secret": "57ae89c6-f8a0-4868-8c5d-0946825e9d10",
+      "username": "admin",
+      "password": "P@$$w0rd1234"
+    },
+    "viewer": {
+      "viewer_url": "http://localhost:8081/VIEWER/api/integration"
+    },
+    "apps": [
+      {
+        "name": "DMS .NET",
+        "integration_id": 1,
+        "urls": ["http://localhost:9191/VIEWER"]
+      },
+      {
+        "name": "DMS Java",
+        "integration_id": 1,
+        "urls": ["http://localhost:8081/DMS/apis/"]
+      }
+    ]
+  },
+  "token_generator": {
+    "token_url": "http://localhost:9190/connect/token",
+    "username": "admin",
+    "password": "P@$$w0rd1234",
+    "scope": "IdentityServerApi",
+    "grant_type": "password",
+    "apps": [
+      {
+        "name": "DMS",
+        "client_id": "6a758e2e-8ce8-4a75-92ef-8ea93f4b9491",
+        "client_secret": "b28027b0-664f-4162-9d17-605b074f036f"
+      },
+      {
+        "name": "Case",
+        "client_id": "ID_CASE",
+        "client_secret": "SECRET_CASE"
+      },
+      {
+        "name": "Viewer",
+        "client_id": "ID_VIEWER",
+        "client_secret": "SECRET_VIEWER"
+      },
+      {
+        "name": "DS",
+        "client_id": "ID_DS",
+        "client_secret": "SECRET_DS"
+      },
+      {
+        "name": "CTS",
+        "client_id": "ID_CTS",
+        "client_secret": "SECRET_CTS"
+      }
+    ]
+  }
+}
